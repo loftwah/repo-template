@@ -29,3 +29,7 @@ Check the [current guide](https://effect.website/docs/v4/getting-started/install
 ## Web projects
 
 For changed HTML, CSS or client JavaScript, use [Modern Web Guidance](WEB.md#browser-decisions) for browser behaviour, support and fallbacks. Keep the project's design direction and Impeccable for visual decisions. Skip the web lookup for unchanged UI, services, infrastructure, scripts and domain logic. Use [the Workers route](WEB.md#cloudflare-workers) only when the project targets Cloudflare.
+
+## Resuming work
+
+GitHub issues and pull requests own live work and dependencies. Start from the current default branch, read the owning thread and check related PRs. Canonical code, tests and docs own behaviour. Treat generated plans, old ledgers and reports as evidence. Keep decisions, proof, shared files, blockers and the next step on the owning thread before handing off. We do not use Beads. Follow the [worker and cleanup contract](WORKERS.md) for parallel or interrupted work.
