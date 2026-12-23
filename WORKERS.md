@@ -9,7 +9,7 @@ Check the account and repository, the current base and the thread. For example, 
 ```sh
 gh api user --jq .login
 gh repo view --json nameWithOwner,defaultBranchRef
-gh issue view 3 --comments
+gh issue view 3 --json title,body,comments
 gh api --paginate 'repos/loftwah/repo-template/issues?state=open&per_page=100' --jq '.[] | [.number, .title, .html_url] | @tsv'
 git worktree list
 git status --short
