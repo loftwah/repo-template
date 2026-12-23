@@ -59,7 +59,7 @@ npm exec -- cf deploy --dry-run
 
 The generated scripts run `cf dev`, `cf build` and `cf deploy`. Keep the dry-run flag for rehearsal. Check the typed worker name, entrypoint, compatibility date and bindings in `cloudflare.config.ts`, the Cloudflare Vite plugin in `vite.config.ts` and the generated manifest. For maintained TypeScript logic use the [service pattern](typescript/verify.ts) behind the fetch handler.
 
-With cf 1.1.0 the local greeting returned Hello World! and the dry run reported the WORLD text binding and a 0.21 KiB upload. This example needs no remote resources. For authorised remote work confirm the account and use a scoped `CLOUDFLARE_API_TOKEN` and `CLOUDFLARE_ACCOUNT_ID` through the existing secret store. Keep them out of source and receipts. Use `cf cli search "create a database"`, `cf schema d1 create` and command help to inspect the operation. Check local versus remote explicitly before any data command.
+With cf 1.1.0 for init and the generated project’s local cf 1.3.0 for development, build and dry run, the greeting returned Hello World! and the dry run reported the WORLD text binding and a 0.21 KiB upload. This example needs no remote resources. For authorised remote work confirm the account and use a scoped `CLOUDFLARE_API_TOKEN` and `CLOUDFLARE_ACCOUNT_ID` through the existing secret store. Keep them out of source and receipts. Use `cf cli search "create a database"`, `cf schema d1 create` and command help to inspect the operation. Check local versus remote explicitly before any data command.
 
 ### Import an existing Wrangler project
 
