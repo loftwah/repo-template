@@ -1,0 +1,13 @@
+{
+  "name": "release-check",
+  "private": true,
+  "type": "module",
+  "engines": { "node": "^22.23.0 || ^24.22.0 || ^26.12.0" },
+  "packageManager": "npm@11.21.3",
+  "scripts": {
+    "check": "tsc --noEmit && node --test verify.test.ts",
+    "verify": "node cli.ts"
+  },
+  "dependencies": { "effect": "4.2.2" },
+  "devDependencies": { "@types/node": "26.6.12", "typescript": "7.1.2" }
+}
