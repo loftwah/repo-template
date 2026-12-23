@@ -33,3 +33,5 @@ For changed HTML, CSS or client JavaScript, use [Modern Web Guidance](WEB.md#bro
 ## Resuming work
 
 GitHub issues and pull requests own live work and dependencies. Start from the current default branch, read the owning thread and check related PRs. Canonical code, tests and docs own behaviour. Treat generated plans, old ledgers and reports as evidence. Keep decisions, proof, shared files, blockers and the next step on the owning thread before handing off. We do not use Beads. Follow the [worker and cleanup contract](WORKERS.md) for parallel or interrupted work.
+
+Before committing, [check the effective Git author and committer](WORKERS.md#commit-credit). Carry the project's approved identity into each worker. Never turn a lane name into a GitHub address.

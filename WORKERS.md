@@ -38,3 +38,20 @@ For a browser project, run two independent previews at once with distinct listen
 Do not add a second backlog, a synchronisation service or Beads. Reconsider tracking only with a separate owner-approved case showing a measured failure of the current approach.
 
 Keep Jev out of the runtime and tooling. A separate evaluation would need a supported public interface, documented costs and credentials, a representative workload, calibrated accuracy, measured latency and cost, and a safe fallback. Keep game rules deterministic.
+
+## Commit credit
+
+Use the [portfolio provenance rule](https://github.com/loftwah/woodhouse-new/blob/0205b7a4e079cb9a9c8f21524b205c63a5a75417/docs/AGENT_INDEX.md#git-identity-and-provenance). In a new project, select an explicitly approved verified owner address, account-specific GitHub noreply address or genuine bot identity. In an existing project, confirm the project's approved identity before using it. Never copy a contributor's identity from history. Keep lane labels in branch names and work records.
+
+Check both effective values inside the worker. Environment overrides can supersede repository settings. Keep private addresses out of reports.
+
+```sh
+git var GIT_AUTHOR_IDENT
+git var GIT_COMMITTER_IDENT
+```
+
+Compare each with the approved identity for its role. If either differs, correct the originating task configuration or remove the incorrect per-command override. Check again before writing a commit. Preserve genuine authors and co-author trailers when resuming another person's work. Add credit only for actual participation.
+
+A Git author claims the work. The committer records the revision. Neither field proves who authenticated the push, reviewed the change or merged it. An invented noreply address can match a stranger, as [the attribution incident](https://github.com/loftwah/woodhouse-new/issues/249) showed. Inspect the diff, PR, permissions and push evidence before treating a mismatch as an access incident. Preserve published history.
+
+The [account check and regression cases](https://github.com/loftwah/woodhouse-new/blob/0205b7a4e079cb9a9c8f21524b205c63a5a75417/scripts/check-git-identity.test.mjs) distinguish an invented lane address from the account's numeric noreply or verified address. Missing access to private email records leaves identity unconfirmed. Use existing approval evidence without expanding permissions. [App Composer #478](https://github.com/loftwah/app-composer/issues/478) shows how a project can apply its own approved list.
