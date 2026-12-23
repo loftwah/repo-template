@@ -25,3 +25,7 @@ Preserve each consumer's architecture, tools, identity, domain rules, data and r
 Start maintained TypeScript projects from [typescript](typescript). Use Effect 4 for I/O, configuration, persistence and asynchronous orchestration. Keep synchronous domain, rendering and game rules plain where clearer. Decode external data with Schema, type meaningful failures and use Context.Service with Layers for dependencies. Compose at the application root. Only program and framework edges run effects or bridge promises. Use scopes for acquired resources, pass cancellation through, and bound timeouts and retries according to the operation's safety. Substitute test layers for external systems.
 
 Check the [current guide](https://effect.website/docs/v4/getting-started/installation) and [migration notes](https://github.com/Effect-TS/effect/blob/main/MIGRATION.md) before changing the stack. Keep TypeScript, runtime and Effect packages compatible. Check examples against the installed v4 declarations. Leave experimental modules out of the default.
+
+## Web projects
+
+For changed HTML, CSS or client JavaScript, use [Modern Web Guidance](WEB.md#browser-decisions) for browser behaviour, support and fallbacks. Keep the project's design direction and Impeccable for visual decisions. Skip the web lookup for unchanged UI, services, infrastructure, scripts and domain logic. Use [the Workers route](WEB.md#cloudflare-workers) only when the project targets Cloudflare.
