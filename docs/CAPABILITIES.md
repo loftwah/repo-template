@@ -1,0 +1,16 @@
+# Choose the smallest useful tool
+
+Start with the failing user action. Reproduce it with the project's pinned tools, isolate the first wrong result and keep that input for regression testing. Prefer direct code. Decode external data, handle tagged outcomes exhaustively and keep errors visible. Check a proposed abstraction against a second use.
+
+| Task | Route | Evidence and limits |
+| --- | --- | --- |
+| Product words, dialogue or artwork brief | Read the selected voice, version, local dialect, character rules and approved references first. Loftwah projects use [the house voice](https://github.com/loftwah/woodhouse-new/issues/204) with local notes. Third-party apps keep their creator's voice. | Preserve names, accounts and rights. Label proposals separately. Backend work needs no creative archive. |
+| Illustration or mascot | Use approved authored art or the authorised image workflow. Keep lettering in the approved composition. | No programmatic visible additions without explicit direction. Inspect actual shipped pixels for crop, stray frames, neighbouring art, legibility and distinct poses in context. Verify expressive motion when requested. |
+| Web interaction | Use Impeccable and a reviewed snapshot of Web Interface Guidelines. Exercise the journey in headless Playwright. | Inspect pixels, keyboard, touch, focus, motion and errors. Use [browser guidance](../WEB.md) for fallback decisions. |
+| Structural review | Use project tests and a scoped diff. Consider Knip for unused JS, jscpd for repeated defects, selected SonarJS checks for complex branches and one boundary tool for defined layers. | Start with advisory findings. Verify public consumers before removal. React Doctor and React Best Practices apply to React only. Reserve @shadcn/lint for Tailwind 4 with a token contract. |
+| Security | Use the project's authorised read-only audit route, including Cloudflare security-audit where applicable. | Isolate the audit. Give remediation to a separately authorised writer. Review or planning instructions end with that subtask. |
+| Delivery | Check the account, target and existing command. Verify live revision and affected action. | For two Workers verify each binding and order separately. A static site needs no storage credentials. A desktop app needs package identity. A composed app needs independent origin, host pin and mounted journey. |
+
+A SKILL.md gives instructions. A plugin can package them. A CLI runs locally. A remote MCP exposes scoped operations. Only the owner and project release process establish authority. Use a single reviewed source and minimal adapters. Keep the trigger, exclusions, inputs, expected output, permissions, revision, licence, verification and fallback beside each adopted tool.
+
+Check discovery inside each supported client and backend version. Record installed, discovered, invoked and verified separately. Reuse valid host evidence and check the project target again. Preserve custom skills and unrelated settings. Check current official endpoints before changing configuration. Use a compatible existing route when an optional capability is missing and name the remaining gap. Keep Wrangler where adopted. Select the account, environment and resource explicitly for remote commands. A migration needs separate scope. Do not add a schedule or sender without its own authority.
