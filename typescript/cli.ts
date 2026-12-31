@@ -3,7 +3,7 @@ import { Effect, Layer } from "effect"
 import { Source, Unavailable, verify } from "./verify.ts"
 
 const [, , app, commit, file] = process.argv
-if (!file) {
+if (process.argv.length !== 5 || !file) {
   console.error("Usage: npm run verify -- APP FULL_COMMIT BUILD_JSON_PATH")
   process.exitCode = 2
 } else {
