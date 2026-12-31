@@ -12,9 +12,7 @@
 
 Owner direction: apply the [portfolio ambition guidance](https://github.com/loftwah/app-composer/blob/main/docs/ambitious-outcomes.md), with local adoption owned by [#2](https://github.com/loftwah/repo-template/issues/2). This compact local summary is sufficient when the reference is unavailable.
 
-Start from the intended user result and the current owning issue. Use relevant original evidence, saved decisions and actual implementation. Supply ordinary professional work needed to finish that result, choose concrete methods and tools, and bring in other disciplines only where they improve the output. State an ambitious observable target, investigate limitations and retain honest results. The current task boundary remains binding; reading these rules does not activate the whole backlog.
-
-Verify the actual claim with proportionate independent evidence and carry authorised work through the project's normal review, merge, release and affected-flow check. Model self-assessment and issue creation alone do not prove success. Retain the useful decision, source, result and next action so a later agent changes its behaviour.
+Start with the user action and owning issue. Check the original evidence and decisions. Stay in scope. Choose the smallest useful tools and verify the result independently. Carry authorised changes through review, integration, release and a check at the destination. Keep the source, result and next action on the thread.
 
 Current portfolio limits are at most two active implementation units and one **120-second routine first-edit-to-verified-destination budget**. Preserve the clock across retries; record an overrun and the bottleneck, then continue safe resolution. Documentation-only work finishes on main with its relevant check; this template has no production deployment. Do not add broad test programmes, routine owner approval gates or another scheduler.
 
